@@ -1,4 +1,18 @@
-"venv/" 
-"node_modules/" 
-".env" 
-"__pycache__/" 
+﻿# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Node / Vue
+node_modules/
+dist/
+.DS_Store
+
+# Build output
+frontend/dist/
+backend/__pycache__/
+
+# IDE / System files
+.vscode/
+.idea/
